@@ -1,6 +1,7 @@
 return {
 	{ "Việt Nam", {
 		{ "Anh Là Một Thằng Tồi", "rbxassetid://109512819971056" },
+		{ "Sao Anh Ra Đi ", "rbxassetid://104407363987058" },
 		{ "2 Phút Hơn (Remix)", "rbxassetid://78534559289195" },
 		{ "Chỉ Còn Là Giấc Mơ (Remix)", "rbxassetid://121051113937228" },
 		{ "Cố Giang Tình (DJ)", "rbxassetid://103038059531764" },
