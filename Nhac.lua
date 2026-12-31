@@ -17,4 +17,8 @@ return {
       { "Oppa opa", "rbxassetid://135247306181172" },
       { "Pensado em", "rbxassetid://112632165384502" },
 	} },
+	{ "Phonk", {
+      { "MUTILATOR", "rbxassetid://70554245990936" },
+	} },
 }
+
