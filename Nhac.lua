@@ -47,5 +47,10 @@ return {
 		{ "goofy weird meme", "rbxassetid://117159592662271" },
 		{ "Huss Huss", "rbxassetid://73534743643249" },
 		{ "Opa Opa Op", "rbxassetid://135247306181172" },
+			{ "Tổ Quốc VN", {
+		{ "Mưa Đỏ", "rbxassetid://102055738614721" },
+		{ "Khúc Quân Hành Ca", "rbxassetid://113323391483732" },
+		{ "Rồng Thiên nổi giận", "rbxassetid://86406401105714" },
+		{ "Hồn thiên sông núi", "rbxassetid://138060037851265" },
 	} },
 }
