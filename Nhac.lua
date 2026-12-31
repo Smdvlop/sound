@@ -1,5 +1,6 @@
 return {
 	{ "Việt Nam", {
+	     { "Khá Bảnh ", "rbxassetid://91798897826453" },
 		{ "Anh Là Một Thằng Tồi", "rbxassetid://109512819971056" },
 		{ "2 Phút Hơn (Remix)", "rbxassetid://78534559289195" },
 		{ "Chỉ Còn Là Giấc Mơ (Remix)", "rbxassetid://121051113937228" },
@@ -16,6 +17,7 @@ return {
 		-- { "Tên bài", "rbxassetid://123" },
 	} },
 	{ "Phonk", {
+	     { "Pensado em", "rbxassetid://112632165384502" },
 		{ "ROBLOX PHONK", "rbxassetid://136932193331774" },
 		{ "67 KID PHONK", "rbxassetid://125476440612900" },
 		{ "AURA = ∞", "rbxassetid://95131770144654" },
