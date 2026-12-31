@@ -1,8 +1,6 @@
 return {
 	{ "Việt Nam", {
 		{ "Anh Là Một Thằng Tồi", "rbxassetid://109512819971056" },
-		{ "Nhạc Đỏ ", "rbxassetid://74256409629636" },
-		{ "Khá Bảnh ", "rbxassetid://91798897826453" },
 		{ "2 Phút Hơn (Remix)", "rbxassetid://78534559289195" },
 		{ "Chỉ Còn Là Giấc Mơ (Remix)", "rbxassetid://121051113937228" },
 		{ "Cố Giang Tình (DJ)", "rbxassetid://103038059531764" },
@@ -14,11 +12,30 @@ return {
 		{ "Trái đất yêu mặt trời & Nắng có mang em đi", "rbxassetid://140553267266985" },
 		{ "Vạn Vật Thay Đổi Vật Chất Lên Ngôi", "rbxassetid://108477308631109" },
 	} },
-	{ "Hot Tiktok", {
-      { "Oppa opa", "rbxassetid://135247306181172" },
-      { "Pensado em", "rbxassetid://112632165384502" },
+	{ "Hot", {
+		{ "Pensado em", "rbxassetid://112632165384502" },
 	} },
 	{ "Phonk", {
-      { "MUTILATOR", "rbxassetid://70554245990936" },
+	    { "MUTILATOR", "rbxassetid://70554245990936" },
+		{ "Noite do Capim", "rbxassetid://96688874266744" },
+		{ "Aggressive Brazilian Phonk", "rbxassetid://102892380593258" },
+		{ "Montagem Panama", "rbxassetid://110817176848617" },
+		{ "Toma Funk Phonk", "rbxassetid://129098116998483" },
+		{ "Funk Festa", "rbxassetid://103409297553965" },
+		{ "Drift Night Phonk", "rbxassetid://85735197482652" },
+		{ "Favela Drift", "rbxassetid://135689333778399" },
+		{ "Phonk Drift", "rbxassetid://72653741821355" },
+		{ "Tokyo Drift (Deadhell)", "rbxassetid://108989541684739" },
+		{ "Blackout Drift", "rbxassetid://85290495098172" },
+		{ "Toxic Smoke Slowed", "rbxassetid://139719375902695" },
+		{ "GTA VI Phonk", "rbxassetid://112576678639596" },
+		{ "Phonk House", "rbxassetid://114145613542169" },
+		{ "No Pain No Gain", "rbxassetid://129176894324463" },
+		{ "Chill Phonk", "rbxassetid://136974179670066" },
+		{ "67 Kid Phonk", "rbxassetid://125476440612900" },
+		{ "Rat Dance Phonk", "rbxassetid://119598380829349" },
+		{ "Roblox Phonk", "rbxassetid://136932193331774" },
+		{ "Huss Huss Phonk", "rbxassetid://90398999402771" },
+		{ "Cowbell God", "rbxassetid://16190760005" },
 	} },
 }
